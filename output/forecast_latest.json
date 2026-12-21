@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20",
- "as_of": "2026-12-20",
+ "generated": "2026-12-21",
+ "as_of": "2026-12-21",
  "model": "elo-poisson-form-dc-conditional",
  "n_sims": 100000,
  "params": {
