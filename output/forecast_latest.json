@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-31",
- "as_of": "2026-12-31",
+ "generated": "2027-01-01",
+ "as_of": "2027-01-01",
  "model": "elo-poisson-form-dc-conditional",
  "n_sims": 100000,
  "params": {
-  "a": 0.20244583411738193,
-  "b": 0.6435491148097048,
+  "a": 0.1990461298942504,
+  "b": 0.6437752091226285,
   "beta": {
-   "form_diff": 0.07733800776009078
+   "form_diff": 0.07749688639907296
   },
   "covariates": [
    "form_diff"
   ],
-  "rho": -0.030322768482478397,
-  "nll": 25434.87442307075,
-  "n": 18584
+  "rho": -0.030736997332283494,
+  "nll": 24783.179183252654,
+  "n": 18114
  },
  "n_played_group": 72,
  "n_played_ko": 32,
@@ -117,11 +117,11 @@
   "Bosnia and Herzegovina": {
    "win_group": 0.0,
    "reach_r32": 1.0,
-   "reach_r16": 0.18095,
-   "reach_qf": 0.02498,
-   "reach_sf": 0.00441,
-   "reach_final": 0.00012,
-   "champion": 0.0
+   "reach_r16": 0.18202,
+   "reach_qf": 0.02512,
+   "reach_sf": 0.00459,
+   "reach_final": 0.00016,
+   "champion": 1e-05
   },
   "Qatar": {
    "win_group": 0.0,
@@ -135,8 +135,8 @@
   "Switzerland": {
    "win_group": 1.0,
    "reach_r32": 1.0,
-   "reach_r16": 0.76542,
-   "reach_qf": 0.76542,
+   "reach_r16": 0.76535,
+   "reach_qf": 0.76535,
    "reach_sf": 0.0,
    "reach_final": 0.0,
    "champion": 0.0
@@ -155,9 +155,9 @@
    "reach_r32": 1.0,
    "reach_r16": 1.0,
    "reach_qf": 1.0,
-   "reach_sf": 0.20112,
-   "reach_final": 0.04446,
-   "champion": 0.00861
+   "reach_sf": 0.19958,
+   "reach_final": 0.04454,
+   "champion": 0.00869
   },
   "Haiti": {
    "win_group": 0.0,
@@ -180,7 +180,7 @@
   "United States": {
    "win_group": 1.0,
    "reach_r32": 1.0,
-   "reach_r16": 0.74096,
+   "reach_r16": 0.74158,
    "reach_qf": 0.0,
    "reach_sf": 0.0,
    "reach_final": 0.0,
@@ -216,11 +216,11 @@
   "Germany": {
    "win_group": 1.0,
    "reach_r32": 1.0,
-   "reach_r16": 0.81905,
-   "reach_qf": 0.35444,
-   "reach_sf": 0.17389,
-   "reach_final": 0.03702,
-   "champion": 0.00734
+   "reach_r16": 0.81798,
+   "reach_qf": 0.3536,
+   "reach_sf": 0.17455,
+   "reach_final": 0.03771,
+   "champion": 0.00731
   },
   "Cura\u00e7ao": {
    "win_group": 0.0,
@@ -270,11 +270,11 @@
   "Sweden": {
    "win_group": 0.0,
    "reach_r32": 1.0,
-   "reach_r16": 0.23458,
-   "reach_qf": 0.06877,
-   "reach_sf": 0.00464,
-   "reach_final": 0.00037,
-   "champion": 0.0
+   "reach_r16": 0.23465,
+   "reach_qf": 0.0681,
+   "reach_sf": 0.00444,
+   "reach_final": 0.00035,
+   "champion": 2e-05
   },
   "Tunisia": {
    "win_group": 0.0,
@@ -289,7 +289,7 @@
    "win_group": 1.0,
    "reach_r32": 1.0,
    "reach_r16": 1.0,
-   "reach_qf": 0.94548,
+   "reach_qf": 0.94448,
    "reach_sf": 0.0,
    "reach_final": 0.0,
    "champion": 0.0
@@ -326,9 +326,9 @@
    "reach_r32": 1.0,
    "reach_r16": 1.0,
    "reach_qf": 1.0,
-   "reach_sf": 0.9976,
-   "reach_final": 0.91669,
-   "champion": 0.90279
+   "reach_sf": 0.99756,
+   "reach_final": 0.91583,
+   "champion": 0.9019
   },
   "Cape Verde": {
    "win_group": 0.0,
@@ -361,10 +361,10 @@
    "win_group": 1.0,
    "reach_r32": 1.0,
    "reach_r16": 1.0,
-   "reach_qf": 0.62058,
-   "reach_sf": 0.62058,
+   "reach_qf": 0.62128,
+   "reach_sf": 0.62128,
    "reach_final": 0.00129,
-   "champion": 0.00028
+   "champion": 0.00036
   },
   "Senegal": {
    "win_group": 0.0,
@@ -398,17 +398,17 @@
    "reach_r32": 1.0,
    "reach_r16": 1.0,
    "reach_qf": 1.0,
-   "reach_sf": 0.96608,
-   "reach_final": 0.96608,
-   "champion": 0.06484
+   "reach_sf": 0.96584,
+   "reach_final": 0.96584,
+   "champion": 0.06554
   },
   "Algeria": {
    "win_group": 0.0,
    "reach_r32": 1.0,
-   "reach_r16": 0.25904,
-   "reach_qf": 0.05452,
-   "reach_sf": 0.0024,
-   "reach_final": 0.00042,
+   "reach_r16": 0.25842,
+   "reach_qf": 0.05552,
+   "reach_sf": 0.00244,
+   "reach_final": 0.00047,
    "champion": 1e-05
   },
   "Austria": {
@@ -460,10 +460,10 @@
    "win_group": 1.0,
    "reach_r32": 1.0,
    "reach_r16": 1.0,
-   "reach_qf": 0.16581,
-   "reach_sf": 0.02928,
-   "reach_final": 0.00557,
-   "champion": 0.00133
+   "reach_qf": 0.16655,
+   "reach_sf": 0.02972,
+   "reach_final": 0.00574,
+   "champion": 0.00136
   },
   "England": {
    "win_group": 1.0,
@@ -471,7 +471,7 @@
    "reach_r16": 1.0,
    "reach_qf": 1.0,
    "reach_sf": 1.0,
-   "reach_final": 0.02798,
+   "reach_final": 0.02807,
    "champion": 0.0148
   },
   "Croatia": {
